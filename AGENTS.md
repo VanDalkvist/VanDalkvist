@@ -57,7 +57,7 @@ Scope: `README.md`, `README.en.md`, the SVGs they reference, portrait/media asse
 3. Inspect rendered **GitHub Markdown**, not just raw SVG, in light/dark modes, desktop and mobile width. Measure bounding boxes if possible: adjacent panel gaps must be zero, the calendar's outer width must match the nav+sections rows. Use `previews/profile/verify.mjs` for 1100, 390 and 375px profile/file contexts, adapting its fixtures as needed.
 4. Confirm that the contribution bar remains exactly 21 shades, zero is neutral, and highest active days are darkest. Check actual data-source failures rather than silently showing fabricated counts.
 5. The active portrait must be a dark/light SVG using the canonical background. Confirm `preserveAspectRatio="none"` eliminates transparent letterboxing. If adding a GIF/PNG again, regenerate it with the same background and verify decoded edge pixels. Archived GIFs are not active. Do not claim perfect visual uniformity without checking that seam.
-6. Keep PR work on the existing feature branch unless told to merge. Link the PR and published Worker preview and describe any checks that could not run.
+6. Follow [Projects Home / AGENTS.md](https://github.com/VanDalkvist/projects-home/blob/main/AGENTS.md) (MAIN-001, Development-first, MOD-001). Commit to main and link the exact source revision; link any separately authorized Worker preview and describe checks that could not run.
 
 ## File responsibilities
 
